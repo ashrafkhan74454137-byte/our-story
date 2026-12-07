@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="hi-Latn">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="robots" content="noindex,nofollow,noarchive">
+  <meta name="referrer" content="no-referrer">
+  <meta name="description" content="Ek chhoti si duniya, sirf tumhare liye.">
+  <title>Sirf tumhare liye</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="cinema.css">
+  <script src="vault.js" defer></script>
+  <script src="film.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body class="is-locked">
+  <div class="lock-screen" id="lock-screen">
+    <div class="lock-grain" aria-hidden="true"></div>
+    <div class="lock-stars" aria-hidden="true"><span>&#10023;</span><span>&#10022;</span><span>&#10023;</span></div>
+    <main class="lock-content">
+      <p class="eyebrow">EK CHHOTA SA SURPRISE</p>
+      <div class="sealed-envelope" aria-hidden="true"><span class="wax-heart">♥</span></div>
+      <h1>Kuch kahaniyaan<br>sirf <em>do dil</em> jaante hain.</h1>
+      <p class="lock-description">Yeh unhi mein se ek hai.<br>Apna password likho, phir saath chalte hain.</p>
+      <form id="unlock-form" class="unlock-form">
+        <label for="password">Hamari chhoti si chaabi</label>
+        <div class="password-wrap">
+          <input id="password" name="password" type="password" autocomplete="current-password" required placeholder="Password" aria-describedby="unlock-status">
+          <button id="show-password" class="show-password" type="button" aria-label="Password dikhao" aria-pressed="false">Dikhao</button>
+        </div>
+        <button id="unlock-button" class="button button-gold" type="submit">Kahani kholo <span aria-hidden="true">♡</span></button>
+        <p id="unlock-status" role="status" aria-live="polite"></p>
+      </form>
+      <p class="lock-footnote">A little world. A lot of love.</p>
+      <noscript>Is surprise ko kholne ke liye browser mein JavaScript on karo.</noscript>
+    </main>
+  </div>
+  <div id="experience" hidden></div>
+  <dialog id="lightbox" class="lightbox" aria-label="Photo album">
+    <button class="lightbox-close icon-button" aria-label="Photo band karo" type="button">×</button>
+    <div class="lightbox-main"><button id="photo-prev" class="icon-button" type="button" aria-label="Pichhli photo">‹</button><figure><div class="lightbox-photo"><img id="lightbox-image" alt=""></div><figcaption id="lightbox-caption"></figcaption></figure><button id="photo-next" class="icon-button" type="button" aria-label="Agli photo">›</button></div>
+    <p id="photo-count" class="photo-count" aria-live="polite"></p>
+  </dialog>
+  <dialog id="memory-film" class="memory-film" aria-label="Hamari photo film"></dialog>
+  <div id="petals" aria-hidden="true"></div>
+</body>
+</html>
